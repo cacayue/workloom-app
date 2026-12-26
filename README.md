@@ -4,15 +4,19 @@
 
 **A desktop workspace for developers who work with AI agents.** Set a goal, divide the work, and review the changes and checks together.
 
-![Illustrated workflow: define which orders to export, split implementation and testing, then review the CSV.](assets/workflow.gif)
+![Workloom desktop: draft a request, open Presets & Crew, define a reviewer and inspect execution settings.](assets/desktop.gif)
 
-*Illustrative workflow, not a screen recording.*
+**From request to review checklist.** In Presets & Crew, draft a CSV reviewer that checks the export without changing code. These desktop screenshots show the setup, before any agent runs.
+
+[Light workspace](assets/light.png) · [Dark workspace](assets/draft.png) · [Reviewer instructions and execution settings](assets/exec.png)
 
 ## One request, two different jobs
 
 > Add a CSV export for the orders I’m looking at.
 
 The tricky part is “the orders I’m looking at.” Does that mean the current page, every matching order, or the whole database?
+
+![Illustrated workflow: define which orders to export, split implementation and testing, then review the CSV.](assets/workflow.gif)
 
 1. **Agree on scope.** Export every order matching the active filters, across all pages.
 2. **Split the work.** Ask one agent to implement the export and another to check pagination, empty results, and values containing commas.
