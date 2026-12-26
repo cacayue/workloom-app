@@ -41,19 +41,38 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/screenshots/report-zh.png">
-  <img src="assets/demos/atlas-zh.gif" width="100%" alt="主 Agent 委派一次只读检查。复核成员在第二页发现历史类图书《Keeping Time》，主 Agent 对照要求后采纳了这条发现。">
+  <img src="assets/demos/atlas-zh.gif" width="100%" alt="主 Agent 请一位成员只读复核虚构书目。成员在第二页发现历史类图书《Keeping Time》，主 Agent 对照要求后采纳了这条发现。">
 </picture>
 
-选了「设计」，第二页却出现一本历史书。复核成员发现问题，主 Agent 对照需求后确认。[查看虚构书目与只读复核记录 →](docs/guides/atlas-review.zh-CN.md)
+<p align="center">
+  <strong>选了「设计」，第二页却出现了历史书《Keeping&nbsp;Time》。</strong>
+  <a href="docs/guides/atlas-review.zh-CN.md">只读复核记录&nbsp;→</a>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="assets/screenshots/crew-zh.png"><img src="assets/screenshots/crew-zh.png" alt="把需求分析和搜索复核保存在同一个团队里。"><br>团队配置</a></td>
-    <td align="center" width="33%"><a href="assets/screenshots/access-zh.png"><img src="assets/screenshots/access-zh.png" alt="本次请求的执行权限选中只读。"><br>执行权限</a></td>
-    <td align="center" width="33%"><a href="assets/screenshots/insights-zh.png"><img src="assets/screenshots/insights-zh.png" alt="在原对话旁核对进度、上下文和用量。"><br>对话洞察</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="assets/screenshots/crew-zh.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/showcase/compact-crew-zh.png">
+      <img src="assets/showcase/feature-crew-zh.png" width="32%" alt="挑选成员：请一人复核，或让整组参与。查看团队配置原图。">
+    </picture>
+  </a>
+  <a href="assets/screenshots/access-zh.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/showcase/compact-access-zh.png">
+      <img src="assets/showcase/feature-access-zh.png" width="32%" alt="设置权限：本次只读，不改项目文件。查看权限菜单原图。">
+    </picture>
+  </a>
+  <a href="assets/screenshots/insights-zh.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/showcase/compact-insights-zh.png">
+      <img src="assets/showcase/feature-insights-zh.png" width="32%" alt="查看结果：回看结论和上下文用量。查看对话洞察原图。">
+    </picture>
+  </a>
+</p>
 
-[数据与权限](docs/trust/data-and-permissions.zh-CN.md) · [分享使用场景](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml) · [反馈指南](SUPPORT.md)
-
-**Issues 公开可见。** [请勿披露敏感内容。](SECURITY.md)
+<p align="center">
+  <a href="docs/trust/data-and-permissions.zh-CN.md">数据与权限</a> ·
+  <a href="https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml"><strong>分享使用场景 ↗</strong></a> ·
+  <a href="SUPPORT.md">反馈指南</a><br>
+  Issues 公开可见，<a href="SECURITY.md">请勿披露敏感内容</a>。
+</p>

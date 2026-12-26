@@ -41,19 +41,38 @@ One agent can write code and [another can review it](docs/guides/presets-and-cre
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/screenshots/report-en.png">
-  <img src="assets/demos/atlas-en.gif" width="100%" alt="The main agent delegates a read-only review. The reviewer finds Keeping Time, a History book, on page two. The main agent checks the brief and agrees.">
+  <img src="assets/demos/atlas-en.gif" width="100%" alt="The main agent delegates a read-only review of a fictional catalog. The reviewer finds Keeping Time, a History book, on page two. The main agent checks the brief and agrees.">
 </picture>
 
-A History book slipped into *Design* results on page two. A reviewer spotted it and the main agent confirmed it. [20-second read-only review of a fictional catalog →](docs/guides/atlas-review.md)
+<p align="center">
+  <strong>A reviewer found a History book under <em>Design</em> on page two.</strong>
+  <a href="docs/guides/atlas-review.md">20s demo and findings&nbsp;→</a>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="assets/screenshots/crew-en.png"><img src="assets/screenshots/crew-en.png" alt="Save requirements and review roles together."><br>Roles</a></td>
-    <td align="center" width="33%"><a href="assets/screenshots/access-en.png"><img src="assets/screenshots/access-en.png" alt="Set read-only access for this request."><br>Access</a></td>
-    <td align="center" width="33%"><a href="assets/screenshots/insights-en.png"><img src="assets/screenshots/insights-en.png" alt="Inspect progress, context and usage next to the original conversation."><br>Insights</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="assets/screenshots/crew-en.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/showcase/compact-crew-en.png">
+      <img src="assets/showcase/feature-crew-en.png" width="32%" alt="Pick a reviewer or a full team. Open the team settings screenshot.">
+    </picture>
+  </a>
+  <a href="assets/screenshots/access-en.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/showcase/compact-access-en.png">
+      <img src="assets/showcase/feature-access-en.png" width="32%" alt="Set read-only access for this review. Open the permissions menu screenshot.">
+    </picture>
+  </a>
+  <a href="assets/screenshots/insights-en.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/showcase/compact-insights-en.png">
+      <img src="assets/showcase/feature-insights-en.png" width="32%" alt="Check the reply and token use. Open conversation insights at full size.">
+    </picture>
+  </a>
+</p>
 
-[Permissions](docs/trust/data-and-permissions.md) · [Share a workflow](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml) · [Get help](SUPPORT.md)
-
-**Issues are public.** [Keep sensitive information out of reports.](SECURITY.md)
+<p align="center">
+  <a href="docs/trust/data-and-permissions.md">Data use</a> ·
+  <a href="https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml"><strong>Share a workflow ↗</strong></a> ·
+  <a href="SUPPORT.md">Help</a><br>
+  No <a href="SECURITY.md">sensitive data</a> in public Issues.
+</p>
