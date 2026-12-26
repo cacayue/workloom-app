@@ -2,9 +2,21 @@
 
 # How Workloom organizes a task
 
-A conversation is the starting point. You can ask one agent a question, bring in a specialist for a particular check, or return to the same thread to compare the evidence. You don’t have to design a workflow or create a team first.
+## The goal: one project from design to acceptance
 
-## 1. Decide what the agent can work with
+Set the goal in a conversation. For interface work, switch to the **UI/UX design canvas** to compare options. When work spans multiple agents, the **engineering workbench** brings together assignments, open decisions, and results to review. **Project memory** gives the next agent a way to check what you decided, why, and when it applies.
+
+<p align="center">
+  <img src="../../assets/diagrams/iteration-en.png" alt="Planned redesign: approve a search design on the canvas, then build and review it in the workbench. You decide whether to accept it. Project memory carries decisions and sources into the next iteration.">
+</p>
+
+These views are [on the roadmap](../../ROADMAP.md). Approving a design sets the target for development. You still need to check the working product.
+
+## Today's desktop build: start with a conversation
+
+Ask a question directly, or bring in a second agent when you want another opinion. All three steps below start from the same conversation.
+
+### 1. Decide what the agent can work with
 
 ![One conversation connects the working scope, optional collaborators and review of the results.](../../assets/diagrams/overview-en.png)
 
@@ -12,7 +24,7 @@ A conversation is the starting point. You can ask one agent a question, bring in
 
 **Provider and permissions.** The provider connects Workloom to a particular agent and its available models. The permission mode controls what you request for this run. A provider, model and mode that work together on one machine may not be available on another. [What can leave my device?](../trust/data-and-permissions.md)
 
-## 2. Reuse a role without committing to the whole team
+### 2. Reuse a role without committing to the whole team
 
 A **preset** describes a job and its execution preferences. A **skill** supplies a reusable method for doing part of that job. A **crew** groups presets that you often use together. Saving a crew does not start any agents.
 
@@ -22,7 +34,7 @@ In the Atlas catalog, the requirements lead defines what a reader should see, wh
 
 [Set up a role and choose members for one message →](../guides/presets-and-crews.md)
 
-## 3. Follow a handoff and decide what to accept
+### 3. Follow a handoff and decide what to accept
 
 The **main agent** can answer directly or delegate within the allowed scope. A **member** receives a specific assignment in a separate conversation. Open its task from the original conversation to inspect the question, progress and reply. Selecting a name expresses intent; look for an actual task before assuming it ran.
 
@@ -32,4 +44,4 @@ The **main agent** can answer directly or delegate within the allowed scope. A *
 
 A member can return a result without the main agent adopting it. The main agent can adopt a finding without the product meeting its requirements. The developer decides whether the evidence is enough, whether to ask for another check and whether to authorize a change. Changes in a separate worktree do not merge themselves.
 
-[See a completed review that found a defect](../guides/atlas-review.md) · [Current scope and product direction](../../ROADMAP.md)
+[See a completed review that found a defect](../guides/atlas-review.md) · [Product roadmap](../../ROADMAP.md)

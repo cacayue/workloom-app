@@ -8,6 +8,10 @@ Not yet. Workloom is a closed-source desktop application in private development.
 
 The [walkthrough](guides/atlas-review.md) uses a Linux desktop build. It does not establish a public support list for Linux, macOS or Windows.
 
+## Which features on the homepage work today?
+
+The private build supports project conversations, reusable roles, delegation, and independent checks. Saving a conversation doesn't mean a new agent can find a past decision. **Project memory** is the next priority. The **engineering workbench** and **UI/UX design canvas** are longer-term plans. [See the roadmap](../ROADMAP.md)
+
 ## Is Workloom another AI model?
 
 No. It provides a workspace for conversations, projects, permissions and collaboration. A provider supplies the agent and available models. The review uses Codex. The development build also includes Pi and Antigravity connections. Availability and features vary with the installed tool, account and access mode.
@@ -34,4 +38,4 @@ Closing the desktop window can leave work running. To stop a task, check the mai
 
 Check the result against the question you asked. When edits were requested, inspect the correct directory, changes and test results. In the [Atlas review](guides/atlas-review.md), the agents finished the check but identified a failing requirement. No fix was requested.
 
-[Product direction](../ROADMAP.md) · [Ask a question or suggest a workflow](../SUPPORT.md)
+[Product roadmap](../ROADMAP.md) · [Ask a question or suggest a workflow](../SUPPORT.md)

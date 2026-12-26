@@ -1,51 +1,40 @@
-<p align="center">
-  <img src="assets/brand/workloom.png" width="72" height="72" alt="">
-</p>
+<h1 align="center"><img src="assets/brand/workloom.png" width="28" height="28" alt=""> Workloom</h1>
 
-<h1 align="center">Workloom</h1>
+<p align="center"><strong>Lead your AI team from design to delivery.</strong></p>
 
-<p align="center"><strong>A desktop workspace for AI coding agents</strong><br>
-Ask directly or bring in a second agent.<br>
-Review the evidence in one conversation.</p>
 <p align="center">
   <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="ROADMAP.md">Roadmap</a> ·
   <a href="docs/product/architecture.md">Architecture</a> ·
-  <a href="docs/trust/data-and-permissions.md">Permissions</a> ·
   <a href="docs/faq.md">FAQ</a>
 </p>
 
-<p align="center"><em>Closed source · In development · No public build</em></p>
+We're building a desktop workspace for solo developers. Even months later, a new agent should know what you decided and why.
 
-## An independent check
+- **Project memory** (next) — Check sources and revise past decisions.
+- **UI/UX design canvas** (later) — Compare, mark up, and hand off designs.
+- **Engineering workbench** (later) — Assign work, resolve blockers, and check results.
 
-A developer asks a second agent to check a catalog filter. The first ten books all match *Design*. What happens on page two?
+## Today: agent collaboration
+
+One agent can write code and [another can review it](docs/guides/presets-and-crews.md). Follow both in one chat.
+
+**Closed source · No download yet** · [20s demo](assets/demos/atlas-en.gif)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/screenshots/report-en.png">
-  <img src="assets/demos/atlas-en.gif" width="100%" alt="A developer selects Search Reviewer with read-only access. The reviewer spots a History book on page two. The main agent adopts the finding.">
+  <img src="assets/demos/atlas-en.gif" width="100%" alt="The main agent delegates a read-only review. The reviewer finds Keeping Time, a History book, on page two. The main agent checks the brief and agrees.">
 </picture>
 
-*20-second excerpt · Read-only review of a fictional catalog.* [Screenshots and sample data](docs/guides/atlas-review.md)
-
-The reviewer found **Keeping Time**, a History book, on page two. The main agent checked the brief and agreed. The review was complete, but the filter still failed. No files were changed.
-
-## From question to handoff
-
-- **Choose a workspace.** Ask a question without a project, work in an existing folder or isolate a change in a separate Git worktree.
-- **Reuse a role.** Save instructions and model preferences as a [preset](docs/guides/presets-and-crews.md). Choose a whole crew or one reviewer for this message.
-- **Decide what to accept.** Check the provider and permissions before sending. Answer questions as they arise, then compare the changes with the original request.
+In this read-only check of a fictional catalog, a reviewer spotted a History book under *Design* on page two. The main agent confirmed the mismatch. [See the sample and screenshots →](docs/guides/atlas-review.md)
 
 <details>
-<summary>See the full workspace: project, conversation and context usage</summary>
+<summary>See the full desktop workspace</summary>
 
 ![Atlas on the left, the review in the center and conversation insights on the right.](assets/screenshots/insights-en.png)
 
 </details>
 
-[Product direction](ROADMAP.md) · [Data and provider access](docs/trust/data-and-permissions.md)
-
-## Tell us about a handoff
-
-What did you delegate, and what evidence did you need before trusting the result? [Share a fictional example](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml) or [get help](SUPPORT.md).
+[Permissions](docs/trust/data-and-permissions.md) · [Share a workflow](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml) · [Get help](SUPPORT.md)
 
 **Issues are public.** [Keep sensitive information out of reports.](SECURITY.md)

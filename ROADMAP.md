@@ -1,27 +1,38 @@
-[Workloom](README.md) · [中文首页](README.zh-CN.md)
+[Workloom](README.md) / Roadmap · [简体中文](ROADMAP.zh-CN.md)
 
-# Product direction · 产品方向
+# From the first sketch to the next release
 
-Workloom is in private development. These are priorities, not a release schedule.
+We're building Workloom so one developer can lead an AI team over the life of a product. You set the goal, choose a design, and decide what ships. Agents research, propose options, implement changes, and check each other's work. As the product evolves, the team should be able to tell which past decisions still apply.
 
-Workloom 处于内部开发阶段。以下是产品方向，不代表发布时间或上线承诺。
+## The goal: redesign search for phones three months later
 
-## In the desktop build · 开发版已有
+> “Make it easy to switch subjects with one hand on a phone. Don't lose the filter when I turn the page.”
 
-Start a conversation with or without a project, choose a provider and access mode, reuse roles and crews, and bring in a member for a separate check. [See the recorded review.](docs/guides/atlas-review.md)
+Imagine a future redesign of the [fictional Atlas catalog](examples/atlas/Search.md). Here's how we want that work to unfold.
 
-可以直接对话或关联项目，选择服务商和权限，复用角色与团队，也可以只请一位成员独立复核。[查看真实案例。](docs/guides/atlas-review.zh-CN.md)
+### Project memory: start with the last decision
 
-## In validation · 正在验证
+A new agent follows the earlier review back to the original brief. Two rules matter: **turning a page keeps the subject; changing the subject takes you back to page one.** You can open the source and check it against today's brief. If a rule changes, correct the old guidance so the next agent sees both the correction and when it applies.
 
-Make it easier to answer three questions from the original message: Where did the work pause? What context was available? Which findings did the main agent use? Run details and usage information may be incomplete or differ across providers.
+### UI/UX design canvas: point to the change
 
-希望从原消息回答三个问题：工作停在了哪里？当时有哪些上下文？主 Agent 采用了哪些成员结论？当前运行详情和用量信息仍可能缺失，各服务商展示的内容也有差异。
+Switch from the conversation to a canvas. Compare tabs at the top with a drawer at the bottom. Circle the hard-to-reach button, write “Move this to the bottom right,” and review the revision. Hand the approved version and the reasons behind it to a coding agent, then compare the result with that exact design.
 
-## Exploring · 后续探索
+### Engineering workbench: see what needs your attention
 
-Help a developer find a previous project decision, check its source and correct it before using it in a new task. This project knowledge workspace is a proposal, not an available feature.
+Divide the work into layout, filtering, and independent review. Agents work within the permissions you grant. You see which decisions are holding up work and which results are ready to check. Even if the screen matches the design, a book from the wrong subject on page two is a reason to send the change back.
 
-让开发者在新任务中找到以往的项目决定，查看出处，纠正过时内容，再决定是否复用。知识与记忆工作台仍是规划方向。
+The next time someone changes search, they can look up the rules, design tradeoffs, and review findings from this release.
 
-[Suggest a workflow · 分享使用场景](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml) · [Public feedback guidelines · 公开反馈须知](SUPPORT.md)
+## What's ahead
+
+- **Next: project knowledge and memory.** An agent in a new conversation should be able to find a previous correction, check the source, and decide whether it applies. Longer term, we want to trace a project rule to the code it affects.
+- **Later: the engineering workbench and UI/UX design canvas.** Use these views when a task calls for them. Simple questions stay in chat. Approving a design sets the target for development; the finished feature still needs a separate check.
+
+## Today: making agent work easier to follow
+
+The private desktop build supports project conversations, permissions, reusable [roles and crews](docs/guides/presets-and-crews.md), and independent reviews. We're testing whether the original message tells you where work paused, what context was available, and which findings the main agent used. The detail available varies by provider.
+
+The [20-second walkthrough](docs/guides/atlas-review.md) shows one read-only review. Project memory, the engineering workbench, and the design canvas are planned. There is no public download or release date yet.
+
+[Product architecture](docs/product/architecture.md) · [Data and permissions](docs/trust/data-and-permissions.md) · [Share a fictional workflow](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml) · [Public feedback guidelines](SUPPORT.md)
