@@ -11,72 +11,52 @@
 
 <p align="center">
   <a href="README.zh-CN.md">中文</a> ·
-  <a href="assets/demos/atlas-en.gif">Demo</a> ·
   <a href="ROADMAP.md">Roadmap</a> ·
-  <a href="docs/product/architecture.md">Architecture</a>
+  <a href="docs/product/architecture.md">Architecture</a> ·
+  <a href="docs/guides/atlas-review.md">Demo</a>
 </p>
 
-**Workloom** is a desktop app for solo developers. We want your AI team to remember why you chose a design, even several releases later.
+**Workloom is a desktop workspace for solo developers.** We’re building it so you can lead an AI team that knows your product across releases. You set the direction, choose the design, and decide what ships.
 
-<p>
-  <a href="ROADMAP.md#project-memory-start-with-the-last-decision"><img align="left" width="60" src="assets/showcase/memory.png" alt="Project journal"><strong>Project memory</strong></a> · Next<br>
-  Look up past decisions and the reasons behind them.
-</p>
+## Our vision for Workloom
 
-<p>
-  <a href="ROADMAP.md#uiux-design-canvas-point-to-the-change"><img align="left" width="60" src="assets/showcase/design.png" alt="UI/UX design canvas"><strong>UI/UX canvas</strong></a> · Later<br>
-  Compare designs and mark up changes.
-</p>
+After three design revisions, which one did the coding agent get? When a new teammate revisits that feature months later, will it know why you chose that design?
 
-<p>
-  <a href="ROADMAP.md#engineering-workbench-see-what-needs-your-attention"><img align="left" width="60" src="assets/showcase/workbench.png" alt="Engineering workbench"><strong>Dev workbench</strong></a> · Later<br>
-  Assign tasks and review the results.
-</p>
-
-## <img src="assets/showcase/chat.png" width="28" alt="Two conversations"> Today: agent teams
-
-One agent can write code and [another can review it](docs/guides/presets-and-crews.md). Follow both in one chat.
-
-**Closed source · No download** · [FAQ](docs/faq.md)
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/screenshots/report-en.png">
-  <img src="assets/demos/atlas-en.gif" width="100%" alt="The main agent delegates a read-only review of a fictional catalog. The reviewer finds Keeping Time, a History book, on page two. The main agent checks the brief and agrees.">
-</picture>
+We want the brief, the design, the code, and the evidence that it works to stay together. You shouldn’t have to piece together the history from old chats every time you switch tools or agents.
 
 <p align="center">
-  <strong>A reviewer found a History book under <em>Design</em> on page two.</strong>
-  <a href="docs/guides/atlas-review.md">20s demo and findings&nbsp;→</a>
-</p>
-
-<p align="center">
-  <a href="assets/screenshots/crew-en.png">
+  <a href="docs/product/architecture.md">
     <picture>
-      <source media="(max-width: 640px)" srcset="assets/showcase/compact-crew-en.png">
-      <img src="assets/showcase/feature-crew-en.png" width="32%" alt="Pick a reviewer or a full team. Open the team settings screenshot.">
-    </picture>
-  </a>
-  <a href="assets/screenshots/access-en.png">
-    <picture>
-      <source media="(max-width: 640px)" srcset="assets/showcase/compact-access-en.png">
-      <img src="assets/showcase/feature-access-en.png" width="32%" alt="Set read-only access for this review. Open the permissions menu screenshot.">
-    </picture>
-  </a>
-  <a href="assets/screenshots/insights-en.png">
-    <picture>
-      <source media="(max-width: 640px)" srcset="assets/showcase/compact-insights-en.png">
-      <img src="assets/showcase/feature-insights-en.png" width="32%" alt="Check the reply and token use. Open conversation insights at full size.">
+      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/showcase/platform-small-en-dark.png">
+      <source media="(max-width: 640px)" srcset="assets/showcase/platform-small-en-light.png">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/showcase/platform-en-dark.png">
+      <img src="assets/showcase/platform-en-light.png" width="100%" alt="The vision: define a release in product planning, compare designs on a UI/UX canvas, build and verify in the engineering workbench, and keep the reasons behind decisions in project memory.">
     </picture>
   </a>
 </p>
 
-- **Pick a reviewer.** Save roles as a team. Here we chose just the Search Reviewer.
-- **Set access.** Choose *Read only* before sending so the reviewer can’t edit files.
-- **Check the result.** See evidence in the member’s task and usage in *Conversation insights*.
+Start with an idea. Together, you and your AI team map out what users need to do and how you’ll know the feature works. Compare proposals on the canvas and mark up the changes. **The agent building the feature and the agent reviewing it share the approved design and acceptance criteria.**
 
-<p align="center">
-  <a href="docs/trust/data-and-permissions.md">Data use</a> ·
-  <a href="https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml"><strong>Share a workflow ↗</strong></a> ·
-  <a href="SUPPORT.md">Help</a><br>
-  No <a href="SECURITY.md">sensitive data</a> in public Issues.
-</p>
+Try the running product alongside the design. Inspect the changes, tests, and review findings before you ship or ask for another pass. **On the next release, the team can look up why you made those decisions** and check which constraints still apply.
+
+## Roadmap
+
+### <a href="ROADMAP.md#today-making-agent-work-easier-to-follow"><img src="assets/showcase/chat.png" width="25" alt="Current development goals"></a> Now · Agent teams
+
+The private build supports Codex, Pi, and Antigravity. A lead agent can split work across teammates in separate workspaces and ask another agent for an independent review. Follow progress, ask questions, and inspect changes from the original conversation.
+
+We’re testing whether the original conversation makes it clear where work paused, what context survived a model switch, and which review findings the lead acted on.
+
+Workloom is closed source and not yet available for download. [FAQ →](docs/faq.md)
+
+### <a href="ROADMAP.md#next-carry-knowledge-between-tasks"><img src="assets/showcase/memory.png" width="25" alt="Plans for project memory"></a> Next · Project memory
+
+Help a new teammate find project documents, past decisions, and your corrections. Trace a recommendation to its source and revise or retire outdated advice so the next task starts with what you learned.
+
+### <a href="ROADMAP.md#later-specialized-workbenches-when-you-need-them"><img src="assets/showcase/workbench.png" width="25" alt="Plans for specialized workbenches"></a> Later · Design and engineering
+
+Plan the release, then approve a design on the UI/UX canvas. The engineering workbench will show which tasks depend on others, where the team needs a decision, and what’s ready to try.
+
+Longer term, we want to **connect product rules to code**. Before you change a rule, see which features it affects. When you read the code, trace it back to the decision that shaped it.
+
+[Explore the full product roadmap →](ROADMAP.md)

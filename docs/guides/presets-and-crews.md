@@ -30,7 +30,7 @@ Select **Requirements Lead** and **Search Reviewer**, then choose **Save as new 
 ## Choose who participates this time
 
 - **Start a new conversation with one role:** choose **Use on main** to apply the preset to the main agent.
-- **Ask for a separate review:** select one preset and choose **Insert mentions**. This is what we did in the recording.
+- **Ask for a separate review:** select one preset and choose **Insert mentions**. See the [recorded review](atlas-review.md) for an example.
 - **Reuse the group:** choose the saved crew, or adjust the selection for this message only. Check the names before sending. If a preset is missing, reselect it rather than relying on another preset with the same name.
 
 After sending, open the member task to check what actually ran. Saving a preset or inserting a mention is not evidence that work started.

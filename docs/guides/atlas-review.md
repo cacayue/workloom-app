@@ -1,10 +1,15 @@
 [Workloom](../../README.md) / Desktop walkthrough · [简体中文](atlas-review.zh-CN.md)
 
-# A second look at page two
+# Inside an agent review
 
 **The task:** check whether a catalog keeps the reader’s chosen subject when they turn the page. The developer wants a review, not a patch.
 
-This is one read-only session on the Linux desktop build, with one main agent and one reviewer. The Atlas catalog is fictional. You can check the result yourself without installing anything.
+This 20-second recording shows one read-only session on the Linux desktop build, with one main agent and one reviewer. The Atlas catalog is fictional. You can check the result yourself without installing anything.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="../../assets/screenshots/insights-en.png">
+  <img src="../../assets/demos/atlas-en.gif" width="100%" alt="The main agent delegates a read-only review of a fictional catalog. The reviewer finds Keeping Time, a History book, on page two. The main agent checks the brief and agrees.">
+</picture>
 
 ## Read the two inputs
 
@@ -23,19 +28,36 @@ The main agent checked the brief and delegated one review. Opening the member ta
 
 ## Check the evidence
 
-| Selected subject: Design | What the sample contains | Verdict |
-| --- | --- | --- |
-| Page 1 | 10 of 10 books match | Pass |
-| Page 2 | *Keeping Time* is History. *Letter by Letter* is Design. | Fail |
+- **Page 1 passes.** All 10 books match the selected subject, Design.
+- **Page 2 fails.** *Letter by Letter* is Design, but *Keeping Time* is History.
 
 The **review** finished successfully. The **filter** failed the acceptance check. The main agent adopted the finding, not a fix. Workloom had no per-turn diff baseline for this review. A separate Git check of the sample after the run showed a clean working tree.
 
 The snapshot cannot tell us why the mismatch occurred or whether changing the subject resets pagination. The next useful check is to change the subject while on page two and observe which page opens. That would be a separate task.
 
-## Return to the original conversation
+## Where to find the details
 
-Open the member task to inspect its instructions and reply. Use **Conversation insights** for the run summary and available usage information. These screenshots show two views of the same session.
+The first screenshot shows how two roles can be saved together. Only the Search Reviewer took part in this review, with read-only access. Open the member task for the original instructions and evidence, or Conversation insights for the run summary and usage. Select any image for the full desktop view.
 
-![Workloom in dark mode with the Atlas project, main conversation, two completed steps and Conversation insights.](../../assets/screenshots/insights-en.png)
+<p align="center">
+  <a href="../../assets/screenshots/crew-en.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-crew-en.png">
+      <img src="../../assets/showcase/feature-crew-en.png" width="32%" alt="Pick a reviewer or a full team. Open the team settings screenshot.">
+    </picture>
+  </a>
+  <a href="../../assets/screenshots/access-en.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-access-en.png">
+      <img src="../../assets/showcase/feature-access-en.png" width="32%" alt="Set read-only access for this review. Open the permissions menu screenshot.">
+    </picture>
+  </a>
+  <a href="../../assets/screenshots/insights-en.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-insights-en.png">
+      <img src="../../assets/showcase/feature-insights-en.png" width="32%" alt="Check the reply and token use. Open conversation insights at full size.">
+    </picture>
+  </a>
+</p>
 
 [Watch the 20-second recording](../../assets/demos/atlas-en.gif) · [Configure a reviewer](presets-and-crews.md) · [Understand access](../trust/data-and-permissions.md)

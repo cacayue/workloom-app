@@ -1,10 +1,15 @@
 [Workloom](../../README.zh-CN.md) / 桌面实录 · [English](atlas-review.md)
 
-# 再看一眼第二页
+# 20 秒实录：独立复核
 
 **任务：** 读者翻页后，书目是否仍符合选中的分类？这次只检查，不修复。
 
 以下是 Linux 桌面版上的一次真实协作，只有一位主 Agent 和一位复核成员，全程使用只读权限。Atlas 是虚构书目项目。无需安装 Workloom，你也能核对这次结论。
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="../../assets/screenshots/insights-zh.png">
+  <img src="../../assets/demos/atlas-zh.gif" width="100%" alt="主 Agent 请一位成员只读复核虚构书目。成员在第二页发现历史类图书《Keeping Time》，主 Agent 对照要求后采纳了这条发现。">
+</picture>
 
 ## 先看两份输入
 
@@ -25,19 +30,36 @@
 
 ## 自己核对结果
 
-| 当前筛选：设计 | 样本里的实际内容 | 结论 |
-| --- | --- | --- |
-| 第一页 | 10 本书全部属于设计类 | 通过 |
-| 第二页 | 《Keeping Time》属于历史类，《Letter by Letter》属于设计类 | 未通过 |
+- **第一页通过。** 选中「设计」后，10 本书都属于设计类。
+- **第二页未通过。** 《Letter by Letter》属于设计类，《Keeping Time》却属于历史类。
 
 **复核任务完成了，筛选功能却没有通过验收。** 主 Agent 采纳的是问题判断。这次复核没有可用的单轮差异基线；结束后另用 Git 检查了示例项目，工作区没有改动。
 
 两页静态样本无法说明出错原因，也不能证明切换分类会回到第一页。下一步可以在第二页切换分类，观察页码是否重置。这是另一项检查。
 
-## 回到原对话
+## 在哪里看分工和结果？
 
-打开成员任务，看当时的指令和回复。打开「对话洞察」，看这次执行的摘要及可用的用量信息。两张截图来自同一次会话，分别展示相关界面。
+第一张图展示如何把两种角色存成团队。这次只请了其中的「搜索复核」，请求权限为只读。打开成员任务可以核对原话和证据，「对话洞察」则显示执行摘要和用量。点击图片可看完整界面。
 
-![Workloom 浅色工作台，左侧为 Atlas 项目，中间为两步已完成的复核对话，右侧为对话洞察。](../../assets/screenshots/insights-zh.png)
+<p align="center">
+  <a href="../../assets/screenshots/crew-zh.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-crew-zh.png">
+      <img src="../../assets/showcase/feature-crew-zh.png" width="32%" alt="挑选成员：请一人复核，或让整组参与。查看团队配置原图。">
+    </picture>
+  </a>
+  <a href="../../assets/screenshots/access-zh.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-access-zh.png">
+      <img src="../../assets/showcase/feature-access-zh.png" width="32%" alt="设置权限：本次只读，不改项目文件。查看权限菜单原图。">
+    </picture>
+  </a>
+  <a href="../../assets/screenshots/insights-zh.png">
+    <picture>
+      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-insights-zh.png">
+      <img src="../../assets/showcase/feature-insights-zh.png" width="32%" alt="查看结果：回看结论和上下文用量。查看对话洞察原图。">
+    </picture>
+  </a>
+</p>
 
 [观看 20 秒实录](../../assets/demos/atlas-zh.gif) · [配置复核角色](presets-and-crews.zh-CN.md) · [了解权限](../trust/data-and-permissions.zh-CN.md)
