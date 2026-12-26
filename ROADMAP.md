@@ -1,4 +1,4 @@
-[Workloom](README.md) / Roadmap · [简体中文](ROADMAP.zh-CN.md)
+[<img src="assets/brand/workloom.png" width="18" alt=""> Workloom](README.md) / Roadmap · [简体中文](ROADMAP.zh-CN.md)
 
 # From the first sketch to the next release
 
@@ -12,13 +12,19 @@ Imagine a future redesign of the [fictional Atlas catalog](examples/atlas/Search
 
 ### Project memory: start with the last decision
 
+<img align="right" width="76" src="assets/showcase/memory.png" alt="Project journal">
+
 A new agent follows the earlier review back to the original brief. Two rules matter: **turning a page keeps the subject; changing the subject takes you back to page one.** You can open the source and check it against today's brief. If a rule changes, correct the old guidance so the next agent sees both the correction and when it applies.
 
 ### UI/UX design canvas: point to the change
 
+<img align="right" width="76" src="assets/showcase/design.png" alt="Artboard and cursor">
+
 Switch from the conversation to a canvas. Compare tabs at the top with a drawer at the bottom. Circle the hard-to-reach button, write “Move this to the bottom right,” and review the revision. Hand the approved version and the reasons behind it to a coding agent, then compare the result with that exact design.
 
 ### Engineering workbench: see what needs your attention
+
+<img align="right" width="76" src="assets/showcase/workbench.png" alt="Terminal and check mark">
 
 Divide the work into layout, filtering, and independent review. Agents work within the permissions you grant. You see which decisions are holding up work and which results are ready to check. Even if the screen matches the design, a book from the wrong subject on page two is a reason to send the change back.
 

@@ -1,6 +1,6 @@
-[Workloom](README.zh-CN.md) / 产品路线图 · [English](ROADMAP.md)
+[<img src="assets/brand/workloom.png" width="18" alt=""> Workloom](README.zh-CN.md) / 产品路线图 · [English](ROADMAP.md)
 
-# 从第一张草图到下一次迭代
+# 从草图到下一次迭代
 
 我们想让一个开发者带着 AI 团队长期打磨一款产品。你定目标、选方案、验收成果。Agent 查找依据、提出方案、分工实现、相互复核。即使换了成员，团队也能分清哪些决定仍然适用，哪些需要重新讨论。
 
@@ -12,13 +12,19 @@
 
 ### 项目记忆：接着上次的决定做
 
+<img align="right" width="76" src="assets/showcase/memory.png" alt="记忆手册">
+
 新加入的 Agent 从上次的复核记录找到原始需求，指出两条容易混淆的规则：**翻页时保留分类，换分类时回到第一页**。你可以打开出处，与当前需求核对。如果规则变了，就修订旧结论，让下一次任务也能看到更正和适用条件。
 
 ### UI/UX 设计画布：把意见落在具体位置
 
+<img align="right" width="76" src="assets/showcase/design.png" alt="画板与指针">
+
 从原对话切到画布，并排看「顶部标签」和「底部抽屉」两个方案。圈出拇指够不到的按钮，批注「移到右下角」，再看改稿。你确认后，开发 Agent 拿到这版设计和选择它的理由。实现后，你可以对照定稿检查实际界面。
 
 ### 研发工作台：看清哪些事需要你决定
+
+<img align="right" width="76" src="assets/showcase/workbench.png" alt="终端与验收标记">
 
 你把界面、筛选逻辑和独立复核分给不同成员。工作台把需要你决定的问题和待验收的结果放在一起。即使界面与定稿一致，只要第二页还混着其他分类的书，你就可以对照原始要求退回修改。
 
