@@ -1,0 +1,26 @@
+name: Share a workflow · 分享使用场景
+description: Describe a task and where the handoff gets difficult. 描述任务和协作难点。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue / 公开反馈** — Use a fictional example. Do not share credentials, private code, raw logs, personal data or vulnerability details.
+        请用虚构示例。不要提交凭据、私有代码、原始日志、个人数据或漏洞细节。
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do? / 你要完成什么任务？
+      placeholder: "Example: Check that pagination keeps my filters. / 例如：核对翻页后是否保留筛选条件。"
+    validations:
+      required: true
+  - type: textarea
+    id: handoff
+    attributes:
+      label: Where does the handoff break down? / 哪一步交接最困难？
+      description: What did you delegate, and what was missing? 你交给了谁，还缺什么信息？
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What would convince you the work is complete? / 你希望看到哪些验收依据？

@@ -1,33 +1,51 @@
-# Workloom
+<p align="center">
+  <img src="assets/brand/workloom.png" width="72" height="72" alt="">
+</p>
 
-[English](README.md) · [分享使用场景](https://github.com/cacayue/workloom-app/issues/new)
+<h1 align="center">Workloom</h1>
 
-**Workloom 是为开发者设计的 AI Agent 桌面工作台。** 你提出研发目标，安排多个 Agent 分工，再把代码改动和验证结果放在一起审查。
+<p align="center"><strong>面向软件开发者的 AI Agent 桌面工作台</strong><br>
+从一段对话开始，需要时再分工。<br>
+核对成果与依据，由你决定是否采纳。</p>
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="docs/product/architecture.zh-CN.md">产品架构</a> ·
+  <a href="docs/trust/data-and-permissions.zh-CN.md">数据与权限</a> ·
+  <a href="docs/faq.zh-CN.md">常见问题</a>
+</p>
 
-![Workloom 实机操作：起草订单导出需求，打开预设与团队，填写验证职责并展开执行设置。](assets/desktop.gif)
+<p align="center"><em>闭源应用 · 内部开发中，暂未开放下载</em></p>
 
-**从需求到审查清单。** 在「Presets & Crew」里起草一个 CSV 审查角色，写清它要检查什么、哪些文件不能改。动图由桌面安装版截图组成，演示到配置草稿为止。
+## 在原对话里跟进一次独立复核
 
-[浅色工作台](assets/light.png) · [深色工作台](assets/draft.png) · [审查角色与执行设置](assets/exec.png)
+开发者请一位成员复核书目筛选功能。第一页的 10 本书都属于「设计」类，翻到第二页呢？
 
-## 导出订单时，怎样才算做对了？
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/screenshots/report-zh.png">
+  <img src="assets/demos/atlas-zh.gif" width="100%" alt="开发者以只读方式点名一位复核成员。成员在第二页发现历史类图书，主 Agent 核对后采纳了这条发现。">
+</picture>
 
-> 把我正在看的订单导出成 CSV。
+*20 秒桌面实录节选，使用虚构书目。* [查看静态截图与原始样本](docs/guides/atlas-review.zh-CN.md)
 
-最容易出错的是「正在看的订单」。它指当前这一页、所有符合筛选条件的订单，还是数据库里的全部订单？
+复核成员在第二页发现了历史类图书 **《Keeping Time》**。主 Agent 对照需求后采纳了这条发现。**复核已完成，筛选功能却没有通过验收。** 这次检查没有修改文件。
 
-![流程示意：确认订单导出范围，分别实现和测试，最后检查 CSV 文件。](assets/workflow.gif)
+## 从提问到交付
 
-1. **先定范围。** 保留当前筛选条件，导出所有匹配的订单，不限于当前页。
-2. **分开实现和验证。** 一个 Agent 实现导出，另一个检查跨页数据、空结果和字段中带逗号的情况。
-3. **拿结果验收。** 对照 CSV 文件和测试结果。列表每页显示 10 条，筛选命中 23 条，文件就应该有 23 行数据。
+- **选择工作区。** 可以直接提问，在已有项目目录里工作，或用独立的 Git 工作树隔开不同任务的修改。
+- **复用角色。** 把常用职责和模型偏好保存为[角色预设](docs/guides/presets-and-crews.zh-CN.md)。下次可以选用整组成员，也可以只请其中一位复核。
+- **把握执行范围。** 发送前核对服务商和权限，执行中处理提问和审批，结束后对照成员报告和实际改动，再决定是否接受结果。
 
-Workloom 的设计目标是让这些决定和对应的任务保存在一起。第二天继续时，你依然知道为什么要检查这 23 行。
+<details>
+<summary>展开工作台全景：项目、对话与上下文用量</summary>
 
-## 如何试用？
+![左侧是 Atlas 项目，中间是复核对话，右侧是对话洞察。](assets/screenshots/insights-zh.png)
 
-Workloom 目前处于内部开发阶段，应用源码不公开。这个仓库用于产品介绍和反馈，暂不提供公开下载。
+</details>
 
-## 你在哪一步最费时间？
+[产品方向](ROADMAP.md) · [数据去向与服务商权限](docs/trust/data-and-permissions.zh-CN.md)
 
-欢迎[提交使用场景](https://github.com/cacayue/workloom-app/issues/new)：你交给 Agent 什么任务，交接时遇到了什么问题，验收前最想看到什么？反馈公开可见，请用虚构示例代替真实项目资料。
+## 说说你遇到过的交接难题
+
+你曾把什么任务交给 Agent？验收前，还想看到哪些证据？欢迎[用虚构例子分享场景](https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml)，或[查看反馈指南](SUPPORT.md)。
+
+**Issues 公开可见。** [请勿披露敏感内容。](SECURITY.md)

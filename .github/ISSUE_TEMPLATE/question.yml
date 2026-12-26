@@ -1,0 +1,30 @@
+name: Question or problem · 问题反馈
+description: Ask about the product or report a problem with the guide or app. 提问、纠错或反馈问题。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public issue / 公开反馈** — Do not post private code, raw logs, credentials, personal data or vulnerability details. Use sanitized examples only.
+        请先脱敏。不要在标题、正文或附件中披露私有代码、原始日志、凭据、个人数据或漏洞细节。
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 问题范围
+      options:
+        - Product question / 产品咨询
+        - Guide or demo / 指南或演示
+        - Desktop behavior / 桌面应用
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or unexpected behavior / 你的问题或观察到的异常
+      description: For a problem, describe what you expected and what happened instead. 如有异常，请说明预期和实际结果。
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Public guide link or app version / 公开文档链接或应用版本
+      description: Only if relevant. Do not paste local paths. 如适用，请勿粘贴本机路径。
