@@ -70,6 +70,10 @@ One agent can write code and [another can review it](docs/guides/presets-and-cre
   </a>
 </p>
 
+- **Pick a reviewer.** Save roles as a team. Here we chose just the Search Reviewer.
+- **Set access.** Choose *Read only* before sending so the reviewer can’t edit files.
+- **Check the result.** See evidence in the member’s task and usage in *Conversation insights*.
+
 <p align="center">
   <a href="docs/trust/data-and-permissions.md">Data use</a> ·
   <a href="https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml"><strong>Share a workflow ↗</strong></a> ·

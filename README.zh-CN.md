@@ -70,6 +70,10 @@
   </a>
 </p>
 
+- **挑选成员**：把常用角色存成一组。这次只选了「搜索复核」。
+- **设置权限**：发送前选「只读」。成员能查阅书目，但不能修改文件。
+- **查看结果**：在成员任务里核对证据，在「对话洞察」看进度和用量。
+
 <p align="center">
   <a href="docs/trust/data-and-permissions.zh-CN.md">数据与权限</a> ·
   <a href="https://github.com/cacayue/workloom-app/issues/new?template=workflow.yml"><strong>分享使用场景 ↗</strong></a> ·
