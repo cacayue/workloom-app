@@ -1,62 +1,43 @@
-<h1 align="center">
-  <a href="assets/screenshots/insights-en.png">
-    <picture>
-      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/showcase/compact-en-dark.png">
-      <source media="(max-width: 640px)" srcset="assets/showcase/compact-en-light.png">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/showcase/workloom-en-dark.png">
-      <img src="assets/showcase/workloom-en-light.png" width="100%" alt="Workloom · Lead your AI team from design to delivery. Open the desktop workspace at full size.">
-    </picture>
-  </a>
-</h1>
+<picture>
+  <source media="(max-width:640px) and (prefers-color-scheme:dark)" srcset="assets/mobile-dark-en.png">
+  <source media="(max-width:640px)" srcset="assets/mobile-light-en.png">
+  <source media="(prefers-color-scheme:dark)" srcset="assets/cover-dark-en.png">
+  <img width="100%" src="assets/cover-light-en.png" alt="Workloom · One developer. A team of AI agents.">
+</picture>
 
-<p align="center">
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="ROADMAP.md">Roadmap</a> ·
-  <a href="docs/product/architecture.md">How&nbsp;it&nbsp;works</a> ·
-  <a href="docs/guides/atlas-review.md">Demo</a>
-</p>
+[简体中文](README.zh-CN.md) · [Walkthrough](docs/guides/atlas-review.md) · [Roadmap](ROADMAP.md) · [FAQ](docs/faq.md)
 
-**Workloom is a desktop workspace for solo developers.** We’re building it so you can lead an AI team that knows your product across releases. You set the direction, choose the design, and decide what ships.
+**Workloom is a desktop workspace for solo developers.** Ask a lead agent to divide a task, bring in a second pair of eyes, and decide what ships from the original conversation.
 
-## Our vision for Workloom
+Private development · Codex / Pi / Antigravity · Closed source, no public download yet
 
-After three design revisions, which one did the coding agent get? When a new teammate revisits that feature months later, will it know why you chose that design?
+## Would you ship this search filter?
 
-We want the brief, the design, the code, and the evidence that it works to stay together. You shouldn’t have to piece together the history from old chats every time you switch tools or agents.
+The first page looks right. On page two, the reviewer finds a history book among the design titles.
 
-<p align="center">
-  <a href="docs/product/architecture.md">
-    <picture>
-      <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/showcase/platform-small-en-dark.png">
-      <source media="(max-width: 640px)" srcset="assets/showcase/platform-small-en-light.png">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/showcase/platform-en-dark.png">
-      <img src="assets/showcase/platform-en-light.png" width="100%" alt="The vision: define a release in product planning, compare designs on a UI/UX canvas, build and verify in the engineering workbench, and keep the reasons behind decisions in project memory.">
-    </picture>
-  </a>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/finding-en.png">
+  <img width="100%" src="assets/review-en.gif" alt="Page two includes River Kings, a History book, under Design.">
+</picture>
 
-Start with an idea. Together, you and your AI team map out what users need to do and how you’ll know the feature works. Compare proposals on the canvas and mark up the changes. **The agent building the feature and the agent reviewing it share the approved design and acceptance criteria.**
+*Illustrated example, not a screen recording.* [Check the six books yourself →](docs/guides/atlas-review.md)
 
-Try the running product alongside the design. Inspect the changes, tests, and review findings before you ship or ask for another pass. **On the next release, the team can look up why you made those decisions** and check which constraints still apply.
+## Working with a team today
 
-## Roadmap
+- **Pick the people you need.** Save roles together, then invite just the reviewer for this task. [Set up a crew](docs/guides/presets-and-crews.md)
+- **Follow parallel work.** Open a teammate’s conversation from the original task to ask a question or inspect a change. [Follow a handoff](docs/product/architecture.md)
+- **Keep review separate from approval.** Give the reviewer read-only access and compare the finding with the brief. [Check permissions](docs/trust/data-and-permissions.md)
 
-### <a href="ROADMAP.md#today-making-agent-work-easier-to-follow"><img src="assets/showcase/chat.png" width="25" alt="Current development goals"></a> Now · Agent teams
+## What should the next teammate remember?
 
-The private build supports Codex, Pi, and Antigravity. A lead agent can split work across teammates in separate workspaces and ask another agent for an independent review. Follow progress, ask questions, and inspect changes from the original conversation.
+You approved the third design. Months later, a new agent needs to know why the second one failed. Our goal is to keep that decision with the work it shaped.
 
-We’re testing whether the original conversation makes it clear where work paused, what context survived a model switch, and which review findings the lead acted on.
+![Vision: brief, design, verification and recall](assets/vision-en.png)
 
-Workloom is closed source and not yet available for download. [FAQ →](docs/faq.md)
+**Now** · Agent teams → **Next** · Project memory → **Later** · Design and engineering workbenches. [Explore the roadmap](ROADMAP.md)
 
-### <a href="ROADMAP.md#next-carry-knowledge-between-tasks"><img src="assets/showcase/memory.png" width="25" alt="Plans for project memory"></a> Next · Project memory
+## New in this guide
 
-Help a new teammate find project documents, past decisions, and your corrections. Trace a recommendation to its source and revise or retire outdated advice so the next task starts with what you learned.
+The illustrated Atlas review now includes a six-book sample you can check without installing Workloom.
 
-### <a href="ROADMAP.md#later-specialized-workbenches-when-you-need-them"><img src="assets/showcase/workbench.png" width="25" alt="Plans for specialized workbenches"></a> Later · Design and engineering
-
-Plan the release, then approve a design on the UI/UX canvas. The engineering workbench will show which tasks depend on others, where the team needs a decision, and what’s ready to try.
-
-Longer term, we want to **connect product rules to code**. Before you change a rule, see which features it affects. When you read the code, trace it back to the decision that shaped it.
-
-[Explore the full product roadmap →](ROADMAP.md)
+Choose **Watch** on GitHub for updates. [Ask a question](SUPPORT.md) · [Reporting safely](SECURITY.md)

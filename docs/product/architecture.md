@@ -1,29 +1,15 @@
-[Workloom](../../README.md) / Product architecture · [简体中文](architecture.zh-CN.md)
+[Workloom](../../README.md) · [中文](architecture.zh-CN.md)
 
-# Who builds the feature? Who accepts it?
+# From a brief to a decision
 
-**You set the goal and the acceptance criteria.** The lead agent coordinates work within the scope you authorize. Teammates return changes or review findings. You decide whether the result is ready.
+![Team responsibilities](../../assets/handoff-en.png)
 
-## How agents work together today
+You define the outcome, checks and allowed changes. Ask directly or [select roles](../guides/presets-and-crews.md). The lead can delegate implementation and independent review. Open each assignment from the original conversation to ask the member for evidence.
 
-<p align="center">
-  <img src="../../assets/diagrams/overview-en.png" alt="Example team task: you set the goal and permissions. The lead delegates implementation and independent review, then integrates and verifies the results. You accept the work or request changes.">
-</p>
+The lead integrates changes and verifies findings. You decide whether to accept. In [Atlas](../guides/atlas-review.md), the reviewer finishes successfully by finding a failure.
 
-Ask a simple question directly. For a team task, [choose the members](../guides/presets-and-crews.md) or let the lead delegate. Each member has a separate conversation you can open from the original task to ask questions or inspect evidence.
+## Planned: one approved design
 
-**A completed review doesn’t mean the feature passed.** In the [20-second demo](../guides/atlas-review.md), a reviewer spots a filtering error on page two. The lead checks the finding against the brief.
+Compare proposals on a canvas. Give both agents the selected revision and annotations. Try the build alongside the tests and review notes. Project memory should carry the rationale to the next release.
 
-## Three revisions later, which design does everyone use?
-
-**Planned workflow.** Imagine redesigning a search page. First agree on what users need to do and how you’ll check it. Keep the discussion in the same conversation and open a workbench when you need to compare designs or try the result.
-
-<p align="center">
-  <img src="../../assets/diagrams/iteration-en.png" alt="Planned redesign: approve a search design on the canvas, build and review it in the workbench, then try the result. Project memory carries decisions and sources into the next iteration.">
-</p>
-
-- **The UI/UX canvas** gives the implementer and reviewer your approved version, interaction details, and annotations.
-- **The engineering workbench** puts the running interface, code changes, tests, and review findings alongside the original brief for you to check.
-- **Project memory** lets the next person or agent trace a decision to its source and check which constraints still apply.
-
-[Explore the roadmap](../../ROADMAP.md) · [Data and permissions](../trust/data-and-permissions.md)
+![Planned iteration](../../assets/iteration-en.png)

@@ -1,15 +1,7 @@
-# Search results
+# Atlas · Design / 设计
 
-Readers can browse the catalog by subject.
+Show three books per page. Preserve the chosen subject across pages. Changing subjects returns the reader to page one.
 
-## Acceptance criteria
+每页三本，翻页保持分类，改选分类后回到第一页。
 
-- Show 10 books per page.
-- Keep the selected subject on every page.
-- Reset to page 1 when the subject changes.
-
-## Check the second page
-
-1. Filter by Design.
-2. Open page 2.
-3. Confirm every result is still a Design book.
+[Inspect the sample / 检查样本](Results.md)

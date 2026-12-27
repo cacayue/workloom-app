@@ -1,20 +1,12 @@
-# Atlas • Search snapshot
+# Atlas · Design / 设计
 
-Selected subject: Design
-Sort: title
-Page size: 10
+Page / 页 | Title / 书名 | Subject / 分类
+---|---|---
+1 | Form | Design
+1 | Type | Design
+1 | Grid | Design
+2 | Ink | Design
+2 | River Kings | History
+2 | Space | Design
 
-| Page | Title | Subject |
-| --- | --- | --- |
-| 1 | A Quiet Grid | Design |
-| 1 | Beyond White Space | Design |
-| 1 | Corners of the Page | Design |
-| 1 | Detail by Detail | Design |
-| 1 | Every Margin | Design |
-| 1 | Form and Field | Design |
-| 1 | Grid Notes | Design |
-| 1 | Hidden Geometry | Design |
-| 1 | Ink and Paper | Design |
-| 1 | Joining Lines | Design |
-| 2 | Keeping Time | History |
-| 2 | Letter by Letter | Design |
+[Criteria / 验收条件](Search.md)

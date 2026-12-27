@@ -1,5 +1,7 @@
-# Security · 安全提示
+# Before posting · 公开前检查
 
-**Do not disclose sensitive information in public Issues.** This includes titles, comments, screenshots, and attachments. Keep credentials, private code and data, raw logs, personal information, and vulnerability details out of reports.
+Public issues: never include credentials, personal data, private code, raw logs or vulnerability details. 公开反馈请勿包含凭据、个人信息、私有代码、原始日志或漏洞细节。
 
-**不要在公开 Issues 披露敏感信息。** 标题、正文、评论、截图和附件同样公开。请勿提交凭据、私有代码和数据、原始日志、个人信息或漏洞细节。
+Check titles, attachments, screenshots and replies too. Replace real records with fictional examples. Do not post a vulnerability in a public thread.
+
+标题、附件、截图和回复都要检查。用虚构数据替代真实记录，不要在公开讨论中报告漏洞。

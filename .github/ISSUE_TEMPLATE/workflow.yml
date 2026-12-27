@@ -1,26 +1,22 @@
-name: Share a workflow · 分享使用场景
-description: Describe a task and where the handoff gets difficult. 描述任务和协作难点。
+name: Share a workflow · 分享场景
+description: What needed repeating? / 交接时重复解释了什么？
 body:
-  - type: markdown
-    attributes:
-      value: |
-        **Public issue / 公开反馈** — Use a fictional example. Do not share credentials, private code, raw logs, personal data or vulnerability details.
-        请用虚构示例。不要提交凭据、私有代码、原始日志、个人数据或漏洞细节。
-  - type: textarea
-    id: goal
-    attributes:
-      label: What are you trying to do? / 你要完成什么任务？
-      placeholder: "Example: I want the next agent to know why we kept the old entry point. / 例如：希望下一位 Agent 接手改版时，知道为什么保留旧入口。"
-    validations:
-      required: true
-  - type: textarea
-    id: handoff
-    attributes:
-      label: Where does the handoff break down? / 哪一步交接最困难？
-      description: What did you have to explain again when another agent took over? 换一位 Agent 接手时，你又解释了什么？
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: What would convince you the work is complete? / 你希望看到哪些验收依据？
+- type: markdown
+  attributes:
+    value: 'Public issues: never include credentials, personal data, private code,
+      raw logs or vulnerability details. 公开反馈请勿包含凭据、个人信息、私有代码、原始日志或漏洞细节。'
+- type: textarea
+  attributes:
+    label: Your goal / 任务目标
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: What needed repeating? / 交接时重复解释了什么？
+  validations:
+    required: true
+- type: textarea
+  attributes:
+    label: Acceptance evidence / 验收依据
+  validations:
+    required: false
