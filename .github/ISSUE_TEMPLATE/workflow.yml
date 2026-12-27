@@ -10,14 +10,14 @@ body:
     id: goal
     attributes:
       label: What are you trying to do? / 你要完成什么任务？
-      placeholder: "Example: Check that pagination keeps my filters. / 例如：核对翻页后是否保留筛选条件。"
+      placeholder: "Example: I want the next agent to know why we kept the old entry point. / 例如：希望下一位 Agent 接手改版时，知道为什么保留旧入口。"
     validations:
       required: true
   - type: textarea
     id: handoff
     attributes:
       label: Where does the handoff break down? / 哪一步交接最困难？
-      description: What did you delegate, and what was missing? 你交给了谁，还缺什么信息？
+      description: What did you have to explain again when another agent took over? 换一位 Agent 接手时，你又解释了什么？
     validations:
       required: true
   - type: textarea

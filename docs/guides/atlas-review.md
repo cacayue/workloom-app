@@ -1,63 +1,42 @@
 [Workloom](../../README.md) / Desktop walkthrough · [简体中文](atlas-review.zh-CN.md)
 
-# Inside an agent review
+# A review that caught a defect
 
-**The task:** check whether a catalog keeps the reader’s chosen subject when they turn the page. The developer wants a review, not a patch.
-
-This 20-second recording shows one read-only session on the Linux desktop build, with one main agent and one reviewer. The Atlas catalog is fictional. You can check the result yourself without installing anything.
+**The review finished. The filter failed.** One reviewer spotted a book from the wrong subject on page two. The lead agent checked the original brief and agreed. No files were changed.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="../../assets/screenshots/insights-en.png">
   <img src="../../assets/demos/atlas-en.gif" width="100%" alt="The main agent delegates a read-only review of a fictional catalog. The reviewer finds Keeping Time, a History book, on page two. The main agent checks the brief and agrees.">
 </picture>
 
-## Read the two inputs
+This 20-second clip shows a real read-only session in the Linux development build. One lead agent and one reviewer checked Atlas, a fictional catalog. [Open the recording](../../assets/demos/atlas-en.gif)
 
-- [Search.md — acceptance criteria](../../examples/atlas/Search.md): every page should respect the selected subject. Changing the subject should reset the page number.
-- [Results.md — the actual sample](../../examples/atlas/Results.md): two pages of book titles, with **Design** selected.
+## Check the finding yourself
 
-## Ask for a separate check
+The [acceptance criteria](../../examples/atlas/Search.md) say the selected subject must hold on every page. In the [two-page sample](../../examples/atlas/Results.md), all ten books on page one match *Design*. On page two, *Keeping Time* belongs to *History*.
 
-The developer selected **Search Reviewer** from the preset picker, inserted it into the message and chose **Read only**. The role name in this prompt came from the picker. Typing a name alone does not select an agent.
+The sample shows a mismatch. It can’t tell us what caused it or whether changing the subject resets the page number.
 
-> Does the Design filter hold on page 2? Delegate one read-only check to Search Reviewer and compare the findings with the brief. Use only Search.md and Results.md in Atlas. Return a concise verdict and evidence in plain English text.
+<details>
+<summary>Read both agents’ original replies</summary>
 
-The main agent checked the brief and delegated one review. Opening the member task kept both answers in view. The desktop is shown in English; the original progress messages include Chinese.
+The lead’s conversation is on the left and the reviewer’s task is on the right. Both identify the same book. Some progress messages are in Chinese.
 
 ![Main conversation and reviewer side by side. The reviewer reports Keeping Time under History; the finding is adopted while acceptance remains unconfirmed.](../../assets/screenshots/report-en.png)
 
-## Check the evidence
+</details>
 
-- **Page 1 passes.** All 10 books match the selected subject, Design.
-- **Page 2 fails.** *Letter by Letter* is Design, but *Keeping Time* is History.
+<details>
+<summary>See the original request and how the handoff worked</summary>
 
-The **review** finished successfully. The **filter** failed the acceptance check. The main agent adopted the finding, not a fix. Workloom had no per-turn diff baseline for this review. A separate Git check of the sample after the run showed a clean working tree.
+The developer chose [Search Reviewer](presets-and-crews.md) from the preset picker, inserted it into the message, and set [read-only access](../trust/data-and-permissions.md) for this request.
 
-The snapshot cannot tell us why the mismatch occurred or whether changing the subject resets pagination. The next useful check is to change the subject while on page two and observe which page opens. That would be a separate task.
+> Does the Design filter hold on page 2? Delegate one read-only check to Search Reviewer and compare the findings with the brief. Use only Search.md and Results.md in Atlas. Return a concise verdict and evidence in plain English text.
 
-## Where to find the details
+The recording ends with the review. The final instruction in this diagram, “Keep the change on hold,” illustrates a possible next step. It wasn’t part of the recorded exchange.
 
-The first screenshot shows how two roles can be saved together. Only the Search Reviewer took part in this review, with read-only access. Open the member task for the original instructions and evidence, or Conversation insights for the run summary and usage. Select any image for the full desktop view.
+![Example: the main agent asks for a read-only page check. A reviewer reports an unexpected book. The developer holds off on changes.](../../assets/diagrams/handoff-en.png)
 
-<p align="center">
-  <a href="../../assets/screenshots/crew-en.png">
-    <picture>
-      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-crew-en.png">
-      <img src="../../assets/showcase/feature-crew-en.png" width="32%" alt="Pick a reviewer or a full team. Open the team settings screenshot.">
-    </picture>
-  </a>
-  <a href="../../assets/screenshots/access-en.png">
-    <picture>
-      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-access-en.png">
-      <img src="../../assets/showcase/feature-access-en.png" width="32%" alt="Set read-only access for this review. Open the permissions menu screenshot.">
-    </picture>
-  </a>
-  <a href="../../assets/screenshots/insights-en.png">
-    <picture>
-      <source media="(max-width: 640px)" srcset="../../assets/showcase/compact-insights-en.png">
-      <img src="../../assets/showcase/feature-insights-en.png" width="32%" alt="Check the reply and token use. Open conversation insights at full size.">
-    </picture>
-  </a>
-</p>
+Workloom couldn’t show a before-and-after comparison for this turn. A separate Git check afterward showed a clean working tree in the sample project.
 
-[Watch the 20-second recording](../../assets/demos/atlas-en.gif) · [Configure a reviewer](presets-and-crews.md) · [Understand access](../trust/data-and-permissions.md)
+</details>

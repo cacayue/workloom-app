@@ -1,5 +1,5 @@
 name: Question or problem · 问题反馈
-description: Ask about the product or report a problem with the guide or app. 提问、纠错或反馈问题。
+description: Ask about Workloom or report a problem with the docs, demo, or app. 咨询产品或反馈问题。
 body:
   - type: markdown
     attributes:
@@ -27,4 +27,4 @@ body:
     id: context
     attributes:
       label: Public guide link or app version / 公开文档链接或应用版本
-      description: Only if relevant. Do not paste local paths. 如适用，请勿粘贴本机路径。
+      description: Optional. Please omit local paths. 选填，请勿粘贴本机路径。

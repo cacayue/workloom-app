@@ -12,7 +12,7 @@
 <p align="center">
   <a href="README.zh-CN.md">中文</a> ·
   <a href="ROADMAP.md">Roadmap</a> ·
-  <a href="docs/product/architecture.md">Architecture</a> ·
+  <a href="docs/product/architecture.md">How&nbsp;it&nbsp;works</a> ·
   <a href="docs/guides/atlas-review.md">Demo</a>
 </p>
 

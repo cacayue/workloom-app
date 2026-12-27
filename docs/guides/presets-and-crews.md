@@ -1,48 +1,34 @@
 [Workloom](../../README.md) / Roles and crews · [简体中文](presets-and-crews.zh-CN.md)
 
-# Reuse a reviewer without repeating the brief
+# Save a crew, choose who joins each task
 
-If every search review begins with the same instructions, save those instructions as a **preset**. If two roles often work together, save the pair as a **crew**. You can still ask a quick question without either.
+**Two roles are saved together. Only one is needed this time.** In the [Atlas recording](atlas-review.md), the requirements were already clear. The developer asked only the Search Reviewer to check the results independently.
 
-## Set up a reviewer
+<p align="center">
+  <img src="../../assets/diagrams/roles-en.png" alt="The Catalog Review crew contains Requirements Lead and Search Reviewer. This message can use both or just the reviewer.">
+</p>
 
-1. Choose the project, then open **Presets & Crew** beside the attachment button. Select **New preset**.
-2. Give the role a name, a scope and a responsibility. Keep project-specific conventions in that project.
-3. Add the checks you expect. Confirm the provider, model and execution preferences before saving.
+A **preset** saves a role’s responsibilities, checks, and execution preferences. A **crew** groups presets you often use together. Adjusting the members for one request leaves the saved crew intact. For a quick question, you don’t need either.
 
-Here is a role you could use for the [Atlas example](atlas-review.md):
+## Who should take part?
 
-| Field | Example |
-| --- | --- |
-| Name | Search Reviewer |
-| Scope | Current project only · Atlas |
-| Role | Check catalog results against the active filters. |
-| Instructions | Report the first mismatch with the page, title, expected subject and observed subject. |
+- **Have the lead do the work.** Select a preset in a new conversation and choose **Use on main**.
+- **Ask one member for a separate review.** Select a preset and choose **Insert mentions**. Typing a name alone won’t select the agent.
+- **Bring in a team.** Choose a saved crew, then keep the whole group or just the roles you need.
 
-For a review, choose **Read only** in the conversation too. Writing “do not edit” in the role describes intent; it does not set file permissions.
+After sending, open the member tasks to see who received an assignment. Saving a crew or inserting a mention doesn’t start a task.
 
-## Save a team for later
+<details>
+<summary>Set up the reviewer and crew from the example</summary>
 
-Select **Requirements Lead** and **Search Reviewer**, then choose **Save as new Crew**. Give the combination a purpose, such as checking a search result against the reader’s request. A crew that includes project-only roles stays scoped to that project.
+1. Open **Presets & Crew** beside the attachment button and select **New preset**. Name it **Search Reviewer** and choose **Current project only**.
+2. Describe the role and its checks. For example: “Check results against the active filter. For the first mismatch, report the page, title, expected subject, and actual subject.”
+3. Confirm the provider, model, and execution preferences. Save the role. To reuse the pair, select **Requirements Lead** and **Search Reviewer**, then choose **Save as new Crew**.
 
 ![Saving Catalog Review in Atlas with two selected presets. Saving does not start a task.](../../assets/screenshots/crew-en.png)
 
-## Choose who participates this time
+If a crew includes a project-only preset, the whole crew stays in that project. Reselect missing presets. A new preset with the same name won’t replace the old reference.
 
-- **Start a new conversation with one role:** choose **Use on main** to apply the preset to the main agent.
-- **Ask for a separate review:** select one preset and choose **Insert mentions**. See the [recorded review](atlas-review.md) for an example.
-- **Reuse the group:** choose the saved crew, or adjust the selection for this message only. Check the names before sending. If a preset is missing, reselect it rather than relying on another preset with the same name.
-
-After sending, open the member task to check what actually ran. Saving a preset or inserting a mention is not evidence that work started.
-
-<details>
-<summary>Another example: reviewing a CSV export</summary>
-
-“CSV Reviewer” is a sample name, not a built-in feature. A useful brief is: *23 orders match the active filters. The list shows 10 per page. Verify that the export contains all 23 order IDs exactly once.*
-
-[Preset setup animation](../../assets/desktop.gif) · [Role and checklist](../../assets/exec.png) · [Light draft](../../assets/light.png) · [Dark draft](../../assets/draft.png) · [Workflow illustration](../../assets/workflow.gif)
-
-These earlier screenshots stop at a draft. They do not show an agent running or an export being verified.
 </details>
 
-[How delegation works](../product/architecture.md) · [Permissions and provider access](../trust/data-and-permissions.md)
+For a review, choose [read-only access](../trust/data-and-permissions.md) in the conversation. Writing “do not edit” in a role description doesn’t set permissions.

@@ -12,7 +12,7 @@
 <p align="center">
   <a href="README.md">English</a> ·
   <a href="ROADMAP.zh-CN.md">路线图</a> ·
-  <a href="docs/product/architecture.zh-CN.md">产品架构</a> ·
+  <a href="docs/product/architecture.zh-CN.md">如何协作</a> ·
   <a href="docs/guides/atlas-review.zh-CN.md">20&nbsp;秒实录</a>
 </p>
 
